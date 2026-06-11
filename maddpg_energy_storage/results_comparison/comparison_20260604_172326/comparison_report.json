@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-04T17:23:27.024297",
+  "selfish_strategy": {
+    "total_reward": 54683.07602408284,
+    "congestion_events": 47,
+    "avg_power": 4.1212613601856525,
+    "max_power": 7.670859897330619,
+    "min_power": 0.7734238466484993
+  },
+  "trained_strategy": {
+    "total_reward": 52184.824753497414,
+    "congestion_events": 10,
+    "avg_power": 4.1212613601856525,
+    "max_power": 7.670859897330619,
+    "min_power": 0.7734238466484993
+  },
+  "improvement": {
+    "reward_improvement": -4.56860047427686,
+    "congestion_reduction": 78.72340425531915
+  }
+}

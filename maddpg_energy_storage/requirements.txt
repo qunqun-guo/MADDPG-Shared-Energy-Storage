@@ -1,0 +1,18 @@
+# MADDPG共享储能系统依赖
+
+# 核心深度学习框架
+torch>=1.9.0
+numpy>=1.19.0
+
+# 可视化
+matplotlib>=3.3.0
+
+# 辅助工具
+tqdm>=4.50.0
+
+# 文档生成 (可选)
+sphinx>=3.5.0
+
+# Jupyter支持 (可选)
+jupyter>=1.0.0
+ipywidgets>=7.5.0
